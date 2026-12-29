@@ -1,0 +1,8 @@
+# n8n credential exports: never commit, even encrypted
+_n8n_cred_check/
+n8n_credentials*.json
+
+# Local environment files
+.env
+.env.*
+!.env.example
